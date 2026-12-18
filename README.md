@@ -2,6 +2,8 @@
 
 Kuruçay Beldesi'nin (Tavşanlı, Kütahya) video arşivi. Site GitHub Pages'te yayınlanır, videolar Google Drive'dan oynatılır.
 
+Adres: https://kurucaydanyetisenler.github.io
+
 ## Yeni video ekleme
 
 1. Videoyu Google Drive'a yükleyin.
