@@ -208,21 +208,23 @@ h1 {
 
   /* Başlık: logo ve isim yan yana, kısa */
   .masthead-inner {
-    grid-template-columns: 64px 1fr;
-    gap: .9rem;
+    grid-template-columns: 60px 1fr;
+    gap: .2rem .85rem;
+    align-items: center;
     padding-block: 1.1rem 1.2rem;
   }
-  .logo { width: 64px; height: 64px; box-shadow: 0 0 0 3px var(--bugday); }
-  h1 { font-size: 1.75rem; margin: 0; }
-  .place { margin: .15rem 0 0; font-size: .95rem; }
-  .lead { grid-column: 1 / -1; font-size: 1rem; line-height: 1.45; }
+  .masthead-text { display: contents; }
+  .logo { grid-row: 1 / span 2; width: 60px; height: 60px; box-shadow: 0 0 0 3px var(--bugday); }
+  h1 { grid-column: 2; grid-row: 1; align-self: end; font-size: clamp(1.3rem, 6.4vw, 1.75rem); margin: 0; }
+  .place { grid-column: 2; grid-row: 2; align-self: start; margin: 0; font-size: .95rem; }
+  .lead { grid-column: 1 / -1; grid-row: 3; margin-top: .75rem; font-size: 1rem; line-height: 1.45; }
   .masthead { border-bottom-width: 4px; }
 
   /* Arama ve filtreler: ekranın üstüne yapışık, tek satır */
   .tools {
     position: sticky; top: 0; z-index: 5;
-    grid-template-columns: 1fr;
-    gap: .6rem;
+    grid-template-columns: 1fr auto;
+    gap: .6rem .75rem;
     padding-block: .75rem .6rem;
     background: var(--kirec);
     box-shadow: 0 1px 0 var(--cizgi);
@@ -240,8 +242,9 @@ h1 {
   }
   .chips::-webkit-scrollbar { display: none; }
   .chip { flex: 0 0 auto; padding: .5rem .8rem; font-size: .95rem; }
-  .toggle { justify-self: start; font-size: .95rem; }
-  .count { font-size: .9rem; }
+  .chips { grid-column: 1 / -1; }
+  .toggle { grid-column: 1; justify-self: start; font-size: .95rem; }
+  .count { grid-column: 2; justify-self: end; font-size: .9rem; }
 
   /* Defter */
   .year { margin: 1.5rem 0 0; }

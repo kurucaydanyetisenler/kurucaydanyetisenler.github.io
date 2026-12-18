@@ -104,7 +104,7 @@
     ledger.replaceChildren();
     const avail = list.filter((v) => v.drive).length;
     countEl.textContent = list.length
-      ? `${list.length} video, ${avail} tanesi izlenebilir.`
+      ? `${list.length} video, ${avail} izlenebilir`
       : "";
 
     if (!list.length) {
