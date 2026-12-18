@@ -21,4 +21,4 @@ Kuruçay Beldesi'nin (Tavşanlı, Kütahya) video arşivi. Site GitHub Pages'te 
 - `index.html`: sayfa
 - `style.css`: tasarım
 - `app.js`: listeyi `videolar.json`'dan okuyup defteri oluşturur
-- `img/logo.jpg`: logo
+- `logo.jpg`: logo
