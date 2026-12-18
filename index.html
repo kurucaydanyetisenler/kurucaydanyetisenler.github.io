@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuruçay'dan Yetişenler | Video arşivi</title>
+<meta name="description" content="Kuruçay Beldesi'nin (Tavşanlı, Kütahya) sohbet, defin, düğün ve belde videoları.">
+<meta name="theme-color" content="#2F6B3A">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#defter">Videolara geç</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <img class="logo" src="img/logo.jpg" alt="Kuruçay'dan Yetişenler logosu: buğday başaklarıyla çevrili yeşil çınar yaprağı" width="132" height="132">
+    <div class="masthead-text">
+      <h1>Kuruçay'dan Yetişenler</h1>
+      <p class="lead">Kuruçay Beldesi'nin video defteri. Sohbetler, definler, düğünler ve beldeden günler, tarihine göre sırayla.</p>
+      <p class="place">Tavşanlı, Kütahya</p>
+    </div>
+  </div>
+</header>
+
+<main id="defter">
+  <section class="wrap tools" aria-label="Video ara ve süz">
+    <label class="search">
+      <span class="visually-hidden">Videolarda ara</span>
+      <input id="q" type="search" placeholder="İsim, yer ya da konu ara: defin, Abdullah Sert, düğün…" autocomplete="off">
+    </label>
+    <div class="chips" id="chips" role="group" aria-label="Kategori"></div>
+    <label class="toggle">
+      <input type="checkbox" id="onlyAvail">
+      <span>Sadece izlenebilenler</span>
+    </label>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section class="wrap ledger" id="ledger" aria-label="Videolar"></section>
+
+  <section class="wrap appeal" id="kayip">
+    <div class="appeal-mark" aria-hidden="true"></div>
+    <div>
+      <h2>Kayıp videoları birlikte toparlayalım</h2>
+      <p>Eski YouTube kanalımız Ekim 2025'te kapatıldı ve 615 video kayboldu. Defterde soluk görünenler o videolar. Telefonunuzda, WhatsApp gruplarınızda ya da bilgisayarınızda bunlardan biri varsa bize gönderin, tekrar arşive ekleyelim.</p>
+      <a class="btn" href="https://wa.me/905378503993?text=Merhaba%2C%20elimde%20Kuru%C3%A7ay%27dan%20Yeti%C5%9Fenler%20ar%C5%9Fivinden%20bir%20video%20var." rel="noopener">WhatsApp'tan video gönder</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p>Kuruçay'dan Yetişenler, Kuruçay Beldesi, Tavşanlı / Kütahya</p>
+    <ul class="foot-links">
+      <li><a href="https://www.facebook.com/kurucaydanyetisenler" rel="noopener">Facebook sayfamız</a></li>
+      <li><a href="tel:+905378503993">0537 850 39 93</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

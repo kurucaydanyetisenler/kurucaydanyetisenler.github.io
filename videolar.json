@@ -1,0 +1,26 @@
+{
+  "not": "Yeni video eklemek için listeye bir satır ekleyin. drive: Google Drive dosya ID'si (dosya 'Bağlantıya sahip olan herkes' ile paylaşılmış olmalı). Dosyası olmayan videolarda drive alanını boş bırakın, site onu kayıp olarak gösterir.",
+  "kategoriler": ["Sohbet", "Defin", "Düğün ve sünnet", "Mevlid ve ikram", "Belde"],
+  "videolar": [
+    { "baslik": "Abdullah Sert Efendi'den sıla-i rahim, Kuruçay ziyareti", "tarih": "2021-06-27", "kategori": "Sohbet", "sure": "", "drive": "1sCsFS26KbSXtvd_fi_ytU4kTxjt5g7ep" },
+    { "baslik": "Tavşanlı Rahmet Vakfı ve Abdullah Sert Efendi'nin sıla-i rahim ziyareti", "tarih": "2021-07-02", "kategori": "Sohbet", "sure": "", "drive": "1siNYT972En8Aksfp59xxbMYlW3W4R9ik" },
+
+    { "baslik": "Tavşanlı Kız İmam Hatip Lisesi'nde Prof. Dr. Yasin Pişgin konferansı", "tarih": "2025-10-08", "kategori": "Sohbet", "sure": "", "drive": "" },
+    { "baslik": "Rahmetli Alaaddin Yılmaz'ın ruhuna okunan mevlid-i şerif sonrası ikram dağıtımı", "tarih": "2025-10-16", "kategori": "Mevlid ve ikram", "sure": "3:18", "drive": "" },
+    { "baslik": "Kuruçay Koca Kır'da sohbet", "tarih": "2025-09-04", "kategori": "Sohbet", "sure": "", "drive": "" },
+    { "baslik": "Domaniç Muratlı Köyü'nden rahmetli Ramazan Akbaba'nın defni", "tarih": "2025-08-28", "kategori": "Defin", "sure": "22:42", "drive": "" },
+    { "baslik": "Muhterem Abdullah Sert Hocamız'ın gönül dostları ile Kuruçay ziyaretleri", "tarih": "2025-08-24", "kategori": "Sohbet", "sure": "20:12", "drive": "" },
+    { "baslik": "Kuruçay Camii'nde cuma namazı sonrası yağmur duası ve gözleme ikramı", "tarih": "2025-08-15", "kategori": "Mevlid ve ikram", "sure": "10:19", "drive": "" },
+    { "baslik": "Halil Ünlü'nün sünnet düğünü", "tarih": "2025-08-03", "kategori": "Düğün ve sünnet", "sure": "40:20", "drive": "" },
+    { "baslik": "Horoz ve hindilerin kavgası", "tarih": "2025-07-27", "kategori": "Belde", "sure": "0:55", "drive": "" },
+    { "baslik": "İdris ve Dilan Akhan'ın düğünü", "tarih": "2025-07-14", "kategori": "Düğün ve sünnet", "sure": "23:50", "drive": "" },
+    { "baslik": "Kuruçay Spor şampiyonluk eğlencesi ve hediye çekimleri", "tarih": "2025-06-07", "kategori": "Belde", "sure": "2:15:38", "drive": "" },
+    { "baslik": "Rahmetli Vahide Topçu'nun defni", "tarih": "2025-05-23", "kategori": "Defin", "sure": "30:02", "drive": "" },
+    { "baslik": "Enes Günay Hoca ile tefsir dersi (Âl-i İmran 26. ayet)", "tarih": "2025-05-14", "kategori": "Sohbet", "sure": "33:46", "drive": "" },
+    { "baslik": "Kuruçay Belediyesi Ramazan Bayramı toplu bayramlaşması", "tarih": "2025-03-30", "kategori": "Belde", "sure": "9:32", "drive": "" },
+    { "baslik": "Kadir Gecesi ikram dağıtımı, Kuruçay Camii", "tarih": "2025-03-26", "kategori": "Mevlid ve ikram", "sure": "9:05", "drive": "" },
+    { "baslik": "Kuruçay İlköğretim 6/A sınıfının Tuzsuz Deli Bekir tiyatro gösterimi", "tarih": "2025-03-25", "kategori": "Belde", "sure": "3:08", "drive": "" },
+    { "baslik": "Kuruçay'da yangın: Ramazan Karaduman'ın evi", "tarih": "2025-02-22", "kategori": "Belde", "sure": "40:30", "drive": "" },
+    { "baslik": "Kuruçaylı seramik ustalarımıza ATV hafta sonu sürprizi", "tarih": "2019-12-22", "kategori": "Belde", "sure": "", "drive": "" }
+  ]
+}
